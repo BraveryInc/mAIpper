@@ -15,6 +15,10 @@ Supported input formats:
 - **Loot** (`scans/loot/` or `--loot <dir>`) — credentials, hashes, keys, sensitive files
 - **Misc** (`scans/misc/` or `--misc <dir>`) — arbitrary tool text output for LLM interpretation
 
+## Planned: agent-based analysis
+
+The local Ollama analysis is planned to be replaced by an agent (Claude Agent SDK or headless `claude -p`), with parsing staying in Python. Read [`plans/agent-analysis-plan.md`](plans/agent-analysis-plan.md) before working on the analysis path (`ollama_chat`, the `build_*_ollama_prompt` builders, `validate_ai_output`).
+
 ## Running the Tool
 
 ```bash
